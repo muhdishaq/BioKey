@@ -1,0 +1,6 @@
+BIOKEY_ENC_V1
+{
+  "algorithm": "sha256-stream-hmac",
+  "data": "UBUgahw92tbgy4q0d5TNH/IcJAg64pxL4gQEkIdlGbBjXa7g9fYA1qePXncXbssHGJ3McTSxyGMQzh9pYxFfEJpzBhWr+3rZtnvOoaMwKNGyDjwbzpJ6azSY/87C8Ge5DvG7654CKdWnY6w8jD6yyOUJXWOU2mj46c3w+M0TVrIMn6bxCkAeec+seikRzX5eTqvQK4nV7hk80f8iWQjKQ1yh6iPT2J6K46ClNyJozrIjdAV3bY3nvpiXHLgpAzGlB9Ac3uU5HKfzxlomxlDaLALqMkxH/LvBfHvDEc+iJWI=",
+  "hmac": "ce2bf72add4d9950cc5b3494f03cc37ce7c41666bf8a47f000fc7de4dad50d6a"
+}

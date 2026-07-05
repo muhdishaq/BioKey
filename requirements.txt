@@ -1,0 +1,16 @@
+PyQt6
+pandas
+numpy
+opencv-python
+requests
+pynput
+joblib
+scipy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+mysql-connector-python
+bcrypt
+python-dotenv
+python-telegram-bot>=20
